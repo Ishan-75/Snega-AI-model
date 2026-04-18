@@ -1,0 +1,51 @@
+// Prisma schema as requested in deliverables.
+// This represents the PostgreSQL database structure.
+
+/*
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  username  String   @unique
+  email     String   @unique
+  password  String
+  records   AudioRecord[]
+  messages  ChatMessage[]
+  createdAt DateTime @default(now())
+}
+
+model AudioRecord {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  fileUrl   String
+  analysis  Analysis?
+  createdAt DateTime @default(now())
+}
+
+model Analysis {
+  id         String      @id @default(uuid())
+  audioId    String      @unique
+  audio      AudioRecord @relation(fields: [audioId], references: [id])
+  result     String      // Depressed, Anxious, Normal
+  confidence Float
+  features   Json        // Store pitch, energy, etc.
+  createdAt  DateTime    @default(now())
+}
+
+model ChatMessage {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  message   String
+  response  String
+  createdAt DateTime @default(now())
+}
+*/

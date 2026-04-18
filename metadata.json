@@ -1,0 +1,7 @@
+{
+  "name": "QuantumMind: Voice Mental Health AI",
+  "description": "Voice-based depression and anxiety detection using quantum-inspired NLP and audio analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
